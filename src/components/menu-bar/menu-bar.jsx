@@ -1465,7 +1465,7 @@ class MenuBar extends React.Component {
                     />
                 )}
                 {/* !process.env.OLD_COMPILER && (<TWNews item='dash:news1' id='new-compiler' />) */}
-                {window.location.href.startsWith('https://glitifyorg.github.io/scratch-gui') && (<TWNews
+                {window.location.href.startsWith('https://dev.glitify.pro') && (<TWNews
                     item="dash:news2"
                     id="dev-version"
                 />)}
