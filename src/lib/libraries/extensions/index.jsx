@@ -425,6 +425,28 @@ export default [
         tags: ['glitify'],
         featured: true
         // Not marked as incompatible with Scratch so that clicking on it doesn't show a prompt
+    },
+    {
+        // Not really an extension, but it's easiest to present it as one
+        name: (
+            <FormattedMessage
+                defaultMessage="Mods"
+                description="Name of library item to load a custom extension from a remote source"
+                id="glitify.modsExtension.name"
+            />
+        ),
+        extensionId: 'glitify_mods',
+        iconURL: customExtensionIcon,
+        description: (
+            <FormattedMessage
+                defaultMessage="Load custom extensions from URLs, files, or JavaScript source code."
+                description="Description of library item to load a custom extension from a custom source"
+                id="tw.customExtension.description"
+            />
+        ),
+        tags: ['glitify'],
+        featured: true
+        // Not marked as incompatible with Scratch so that clicking on it doesn't show a prompt
     }
 ];
 
