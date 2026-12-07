@@ -207,7 +207,7 @@ const RenderVersion = () => {
     return (
         <div className={styles.footerText}>
             <div className={styles.commitVersion}>
-                {window.location.href.startsWith('https://dashblocks.org/scratch-gui') ? 'Dev' : (version ? `v${version}` : '?')}
+                {window.location.href.startsWith('https:/dev.glitify.pro') ? 'Dev' : (version ? `v${version}` : '?')}
             </div>
         </div>
     );
@@ -255,7 +255,7 @@ const Footer = () => (
             <div className={styles.footerText}>
                 <FormattedMessage
                     // eslint-disable-next-line max-len
-                    defaultMessage="{APP_NAME} is based on Scratch, TurboWarp and other mods, but not affiliated with these mods. TurboWarp is available for free at: {turbowarpDotOrg}."
+                    defaultMessage="{APP_NAME} is based on Scratch, TurboWarp, Dash and other mods, but not affiliated with these mods. TurboWarp is available for free at: {turbowarpDotOrg}."
                     description="Disclaimer that Dash is based on Scratch and TurboWarp and other mods."
                     id="dash.footer.basedOnDisclaimer"
                     values={{
@@ -267,6 +267,27 @@ const Footer = () => (
                                 rel="noreferrer"
                             >
                                 {'https://turbowarp.org/'}
+                            </a>
+                        )
+                    }}
+                />
+            </div>
+
+            <div className={styles.footerText}>
+                <FormattedMessage
+                    // eslint-disable-next-line max-len
+                    defaultMessage="{APP_NAME} is based on Dash and other mods, but not affiliated with these mods. Dash is available for free at: {turbowarpDotOrg}."
+                    description="Disclaimer that Dash is based on Scratch and TurboWarp and other mods."
+                    id="dash.footer.basedOnDisclaimer"
+                    values={{
+                        APP_NAME,
+                        turbowarpDotOrg: (
+                            <a
+                                href="https://dashblocks.org/"
+                                target="_blank"
+                                rel="noreferrer"
+                            >
+                                {'https://dashblocks.org/'}
                             </a>
                         )
                     }}
@@ -337,7 +358,7 @@ const Footer = () => (
                             id="tw.feedback"
                         />
                     </a>
-                    <a href="https://github.com/DashBlocks/">
+                    <a href="https://github.com/glitifyorg/">
                         <FormattedMessage
                             defaultMessage="Source Code"
                             description="Link to source code"
