@@ -207,7 +207,7 @@ const RenderVersion = () => {
     return (
         <div className={styles.footerText}>
             <div className={styles.commitVersion}>
-                {window.location.href.startsWith('https:/dev.glitify.pro') ? 'Dev' : (version ? `v${version}` : '?')}
+                {window.location.href.startsWith('https://dev.glitify.pro') ? 'Dev' : (version ? `v${version}` : '?')}
             </div>
         </div>
     );
