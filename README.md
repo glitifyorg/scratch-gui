@@ -1,6 +1,6 @@
 # @Glitify/scratch-gui
 
-@TurboWarp/scratch-gui modified for use in [Glitify](https://dev.glitify.pro/) (@Glitify/scratch-gui)
+@Dashblocks/scratch-gui modified for use in [Glitify](https://dev.glitify.pro/) (@Glitify/scratch-gui)
 
 ## Setup
 
