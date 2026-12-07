@@ -278,7 +278,7 @@ const Footer = () => (
                     // eslint-disable-next-line max-len
                     defaultMessage="{APP_NAME} is based on Dash and other mods, but not affiliated with these mods. Dash is available for free at: {turbowarpDotOrg}."
                     description="Disclaimer that Dash is based on Scratch and TurboWarp and other mods."
-                    id="dash.footer.basedOnDisclaimer"
+                    id="glitify.footer.basedOnDashDisclaimer"
                     values={{
                         APP_NAME,
                         turbowarpDotOrg: (
